@@ -6,7 +6,7 @@ permalink: /cv/
 
 ## Curriculum Vitae
 
-[Download my CV (PDF)]({{ "/assets/CV.pdf" | relative_url }})
+[Download my CV (PDF)]({{ "/assets/Mamadou_Barry_CV.pdf" | relative_url }})
 
 **Email** [mhb239@cornell.edu](mailto:mhb239@cornell.edu)  
 **Phone** (929) 278-1937

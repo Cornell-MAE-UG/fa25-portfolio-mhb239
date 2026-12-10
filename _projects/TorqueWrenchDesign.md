@@ -10,5 +10,5 @@ For this MAE 3270 project, we redesigned a beam torque wrench rated for 600 in·
 
 ## Project Report
 
-[View the final report (PDF)]({{ '/assets/pdfs/torque_wrench_report.pdf' | relative_url }})
+[View the final report (PDF)]({{ '/assets/torque_wrench_report.pdf' | relative_url }})
 

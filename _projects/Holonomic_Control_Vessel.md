@@ -8,6 +8,6 @@ image: /assets/images/Autoboat.avif
 
 For our MAE 3260 final group work, I worked with James Xiao, Johanna Stuard, and Hillary Browne to study how the placement and angle of four thrusters affect the motion of a small autonomous surface vessel. My role was to derive how each thruster contributes to the boat’s forward force, sideways force, and turning moment. We compared four layouts in simulation using the same PID controller settings. The X-shaped layout could produce more forward or sideways thrust than the other layouts that could move sideways, while the plus layout tracked the combined forward and sideways command more closely in our diagonal-motion test.
 
-## Proposal and Report
+## Report
 
 - [View the final report]({{ '/assets/surface_vessel_report.pdf' | relative_url }})

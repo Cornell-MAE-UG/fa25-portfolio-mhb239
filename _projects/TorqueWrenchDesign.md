@@ -3,7 +3,7 @@ layout: project
 title: Torque Wrench Design
 description: "Redesigning a 3/8-inch beam torque wrench to improve deflection while meeting strength, fracture, and fatigue requirements."
 technologies: "MATLAB, Granta EduPack, CAD, ANSYS"
-image: /assets/images/TorqueWrench.png
+image: /assets/images/TorqueWrench.jpg
 ---
 
 For this MAE 3270 project, I worked with Mehrab Hossain to redesign a non-ratcheting, 3/8-inch-drive beam torque wrench rated for 600 in·lbf. The goal was to make the handle deflect at least 1 inch at the rated torque so the wrench would be easier to read, while meeting the safety requirements for yielding, crack growth, and fatigue.

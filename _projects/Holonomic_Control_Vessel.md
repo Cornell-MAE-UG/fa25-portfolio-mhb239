@@ -10,4 +10,4 @@ For our MAE 3260 final group work, I worked with James Xiao, Johanna Stuard, and
 
 ## Proposal and Report
 
-- [View the final report]({{ '/assets/documents/surface_vessel_report.pdf' | relative_url }})
+- [View the final report]({{ '/assets/surface_vessel_report.pdf' | relative_url }})

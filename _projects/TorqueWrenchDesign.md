@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Torque Wrench Design and Analysis
+title: Torque Wrench Design
 description: "Redesigning a 3/8-inch beam torque wrench to improve deflection while meeting strength, fracture, and fatigue requirements."
 technologies: "MATLAB, Granta EduPack, CAD, ANSYS"
 image: /assets/images/torque_wrench_cad.png

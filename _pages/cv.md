@@ -4,8 +4,6 @@ title: Mamadou Barry | Curriculum Vitae
 permalink: /cv/
 ---
 
-## Curriculum Vitae
-
 [Download my CV (PDF)]({{ "/assets/Mamadou_Barry_CV.pdf" | relative_url }})
 
 **Email** [mhb239@cornell.edu](mailto:mhb239@cornell.edu)  
